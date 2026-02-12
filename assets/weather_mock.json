@@ -1,0 +1,32 @@
+{
+  "destinations": [
+    {
+      "city": "Goa",
+      "temperature": 30,
+      "rainChance": 10,
+      "humidity": 70,
+      "condition": "Sunny"
+    },
+    {
+      "city": "Manali",
+      "temperature": 8,
+      "rainChance": 60,
+      "humidity": 80,
+      "condition": "Snow"
+    },
+    {
+      "city": "Jaipur",
+      "temperature": 25,
+      "rainChance": 5,
+      "humidity": 40,
+      "condition": "Clear"
+    },
+    {
+      "city": "Kerala",
+      "temperature": 28,
+      "rainChance": 40,
+      "humidity": 85,
+      "condition": "Cloudy"
+    }
+  ]
+}
